@@ -114,7 +114,7 @@ class UIType(Enum) => it defines an enumeration bounded to unique values \
 This helps manage UI properties for different windows while allowing the usage of a single UI renderer class 
 
 
-Thanks for your time! Enjoy! - By English-Group #2
+Thanks for your time! Enjoy! 
 
 # Previews:
 |                                          |                                            |
@@ -125,15 +125,4 @@ Thanks for your time! Enjoy! - By English-Group #2
 |:------------------------------------------:|
 | ![table window](previews/table_window.png) |
 
-## Group Info:
-* Group class: English
-* Group number: 2
-* Member Info:
 
-| Name         | Id  |
-|:-------------|:---:|
-|Andre Dib     |61620|
-|Mohannad Masreh|61984|
-|Naiim Estephan|62243|
-|Joseph Yammine|61548|
-|Daniela Abdo  |61654|
